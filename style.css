@@ -404,3 +404,6 @@ body {
   display: flex;
   justify-content: flex-start;
 }
+.main-container.playlist-layout {
+  grid-template-columns: 1fr;
+}
